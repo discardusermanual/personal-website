@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Your Name</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Personal page of Your Name — interests, writing, and links." />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .wrap {
+      max-width: 720px;
+      margin: 48px auto 64px;
+      padding: 0 16px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 96px 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    .hero img {
+      width: 96px;
+      height: 96px;
+      object-fit: cover;
+      border-radius: 6px;
+      border: 1px solid var(--border, #e2e8f0);
+    }
+
+    .hero h1 {
+      font-size: 28px;
+      line-height: 1.2;
+      margin: 0;
+    }
+
+    .muted {
+      color: #475569;
+    }
+
+    .prose {
+      font-size: 16px;
+      line-height: 1.65;
+    }
+
+    .prose p {
+      margin: 14px 0;
+    }
+
+    .prose ul {
+      margin: 10px 0 18px;
+      padding-left: 22px;
+    }
+
+    .section-title {
+      margin: 28px 0 8px;
+      font-weight: 700;
+    }
+
+    a {
+      color: #0a66c2;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    hr {
+      border: 0;
+      height: 1px;
+      background: #e2e8f0;
+      margin: 28px 0;
+    }
+
+    .site-menu {
+      margin: 40px 0 0;
+      padding-top: 20px;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    .site-menu ul {
+      list-style: none;
+      margin: 12px 0 0;
+      padding: 0;
+      display: grid;
+      gap: 4px;
+    }
+
+    .site-menu li {
+      margin: 0;
+    }
+
+    @media (max-width: 560px) {
+      .hero {
+        grid-template-columns: 56px 1fr;
+        gap: 12px;
+      }
+
+      .hero img {
+        width: 56px;
+        height: 56px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="wrap prose">
+    <header class="hero">
+      <img src="/avatar.png" alt="Your Name portrait" />
+      <div>
+        <h1>Your Name</h1>
+        <p class="muted">Somewhere, Someplace · <a href="mailto:you@your-domain.tld">you@your-domain.tld</a></p>
+        <p>A little about yourself.</p>
+        <p>A little more about yourself.</p>
+      </div>
+    </header>
+
+    <section>
+      <h3 class="section-title">Philosophy</h3>
+      <p>Some more about yourself.</p>
+
+      <h3 class="section-title">Main interests</h3>
+      <p>This and That</p>
+      <ul>
+        <li><strong>Doing This:</strong> A description.</li>
+        <li><strong>Doing That:</strong> Another description.</li>
+      </ul>
+      <p>Take a look at the <a href="/projects.html">projects</a> I've done.</p>
+    </section>
+
+    <section>
+      <h3 class="section-title">Resources</h3>
+      <p>
+        <a href="mailto:you@your-domain.tld">Email</a> ·
+        <a href="https://github.com/username">GitHub</a> ·
+        <a href="https://x.com/username">Twitter</a> ·
+        <a href="/cv.html">CV</a>
+      </p>
+    </section>
+
+    <nav class="site-menu" aria-label="Site links">
+      <strong>Quick links</strong>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/projects.html">Projects</a></li>
+        <li><a href="/books.html">Bookshelf</a></li>
+        <li><a href="https://substack.com/username">Writing</a></li>
+      </ul>
+    </nav>
+  </main>
+</body>
+
+</html>

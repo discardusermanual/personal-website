@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Books</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .wrap {
+      max-width: 720px;
+      margin: 48px auto;
+      padding: 0 16px;
+    }
+
+    a {
+      color: #0a66c2;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .section-divider {
+      display: flex;
+      align-items: center;
+      text-align: center;
+      margin: 2rem 0 1rem;
+      color: #475569;
+      font-weight: 600;
+      font-size: 15px;
+      letter-spacing: 0.3px;
+    }
+
+    .section-divider::before,
+    .section-divider::after {
+      content: "";
+      flex: 1;
+      border-bottom: 1px solid #d1d5db;
+    }
+
+    .section-divider::before {
+      margin-right: 0.75em;
+    }
+
+    .section-divider::after {
+      margin-left: 0.75em;
+    }
+
+    .section-divider+ul {
+      margin-top: 0.25rem;
+    }
+
+    .booklist li {
+      list-style-position: outside;
+      margin-left: 1.1rem;
+      display: list-item;
+    }
+
+    .booklist details {
+      display: block;
+      width: 100%;
+    }
+
+    details summary {
+      list-style: none;
+      cursor: pointer;
+      position: relative;
+      display: inline-block;
+      padding-right: 1.2em;
+    }
+
+    details summary::-webkit-details-marker,
+    details summary::marker {
+      content: "";
+      display: none !important;
+      appearance: none;
+    }
+
+    details summary::after {
+      content: "▾";
+      position: absolute;
+      right: 0;
+      top: 0;
+      color: #94a3b8;
+      font-size: 0.8em;
+      line-height: 1;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="wrap">
+    <h1>Books</h1>
+    <p>Drop in favorites across craft, systems, and storytelling. Replace each blurb with personal notes when ready.</p>
+
+    <ul class="booklist">
+      <li>
+        <details>
+          <summary>
+            <em><a href="https://example.com/book-1" target="_blank" rel="noreferrer">Book Title 1</a></em> — Author One
+          </summary>
+          <p class="blurb">
+            Add two or three sentences about why this book matters to you.
+          </p>
+        </details>
+      </li>
+    </ul>
+
+    <div class="section-divider"><span>Other Fun Recs</span></div>
+
+    <ul class="booklist">
+      <li>
+        <details>
+          <summary>
+            <em><a href="https://example.com/book-2" target="_blank" rel="noreferrer">Book Title 2</a></em> — Author Two
+          </summary>
+          <p class="blurb">Keep placeholder notes here until you have specific thoughts to share.</p>
+        </details>
+      </li>
+    </ul>
+
+    <p><a href="/">← Back to Home</a></p>
+  </main>
+</body>
+
+
+</html>
