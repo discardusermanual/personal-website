@@ -1,41 +1,42 @@
-# Personal Site Starter
+# Personal Site — LLM Cheat Sheet
 
-This repo is a minimal, **static HTML/CSS** site. Drop in your own copy, edit a few text files, and deploy it from any static host (Vercel, Netlify, GitHub Pages, a plain S3 bucket, etc.).
+Drop this README into any LLM/chat so it immediately knows how the repo is organized and what to edit.
 
-## Structure
+## At a glance
+
+- **Stack:** plain HTML + CSS (no frameworks, no build step).
+- **Entry point:** `public/index.html` loads `public/styles.css`.
+- **Extra pages:** projects (`public/projects.html` + detail pages in `public/projects/*`), books (`public/books.html`), CV (`public/cv.html`).
+- **Assets:** avatar.png, resume.pdf, favicon, OG image all live in `public/`.
+- **Scripts:** `package.json` only defines `npm start` → `npx serve public` for local previewing.
+
+## File map
 
 ```
-personal-website/
-  public/
-    index.html
-    projects.html
-    books.html
-    cv.html
-    projects/1/index.html
-    projects/2/index.html
-    styles.css
-    resume.pdf
-    avatar.png
-    og-image.jpg
-    favicon.ico
-    robots.txt
-  package.json
+public/
+  index.html           # Home page hero + nav links
+  projects.html        # Project list page
+  projects/1/index.html
+  projects/2/index.html
+  books.html           # Book list
+  cv.html              # Link to resume PDF
+  styles.css           # Shared typography + colors
+  resume.pdf           # CV
+  avatar.png           # PFP
+  og-image.jpg, favicon.ico, robots.txt
+package.json           # npm metadata + start script
 ```
 
-Everything inside `public/` is already static output. No build step is required unless you decide to add one later.
+## Customize checklist
 
-## Quick start
+1. Replace placeholder text + links inside all HTML files.
+2. Swap in your own `avatar.png` and `resume.pdf`.
+3. Adjust colors/spacing inside `public/styles.css` if desired.
+4. Run `npm install` (optional) then `npm start` to preview via `npx serve public`.
+5. Deploy by uploading the `public/` folder to any static host (Vercel, Netlify, GitHub Pages, etc.).
 
-1. **Make it yours.**
-   - Update the text in `public/index.html`, `public/projects.html`, `public/books.html`, and `public/cv.html`.
-   - Replace `public/avatar.png` and `public/resume.pdf` with your own files.
-   - Tweak shared colors or typography in `public/styles.css`.
-2. **Preview locally** with any simple HTTP server, e.g. `npx serve public`.
-3. **Create a Git repo** and push this folder.
-4. **Deploy** by pointing your host at the `public/` directory.
+## Notes for assistants
 
-## Notes
-
-- The pages only use plain HTML/CSS, so you can edit them from any text editor.
-- Remove any demo project folders you don't need or duplicate them for additional write-ups (`public/projects/*`).
-- `.vercel/` and `node_modules/` are ignored so you can link this folder to your own Vercel account if you prefer that workflow later.
+- No backend or API routes; everything is static.
+- Safe to duplicate any HTML file for more content pages.
+- `.vercel/` and `node_modules/` are gitignored.
